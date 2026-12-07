@@ -11,10 +11,10 @@ export function CategoryPage() {
   const category = slug ? getCategoryBySlug(slug) : undefined;
 
   useDocumentMeta(
-    category ? `${category.name} Tools — NotchBook` : 'Category Not Found — NotchBook',
+    category ? `${category.name} Tools — DeskFox` : 'Category Not Found — DeskFox',
     category
       ? category.description
-      : 'Browse all six academic and student-life tool categories on NotchBook.'
+      : 'Browse all six academic and student-life tool categories on DeskFox.'
   );
 
   if (!category) {

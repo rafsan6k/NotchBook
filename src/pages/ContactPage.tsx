@@ -5,7 +5,7 @@ import { TOOL_REGISTRY } from '../data/toolRegistry';
 
 export function ContactPage() {
   useDocumentMeta(
-    'Contact & Feedback — NotchBook',
+    'Contact & Feedback — DeskFox',
     'Send feedback, suggest a new tool, or report a bug. Everything stays private on your end.'
   );
 
@@ -40,7 +40,7 @@ export function ContactPage() {
           Send feedback or report a bug
         </h1>
         <p className="text-sm sm:text-base text-[var(--ink-secondary)] leading-relaxed">
-          NotchBook runs locally on your computer without a central server. Because of that, this form doesn’t send an email directly. Instead, it formats a clean summary with your browser specs that you can easily copy and paste into an email or message.
+          DeskFox runs locally on your computer without a central server. Because of that, this form doesn’t send an email directly. Instead, it formats a clean summary with your browser specs that you can easily copy and paste into an email or message.
         </p>
       </header>
 

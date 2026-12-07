@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 
 export function NotFoundPage() {
-  useDocumentMeta('Page Not Found — NotchBook', 'The requested page could not be found on NotchBook.');
+  useDocumentMeta('Page Not Found — DeskFox', 'The requested page could not be found on DeskFox.');
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-4">

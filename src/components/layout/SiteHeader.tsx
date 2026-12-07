@@ -32,7 +32,7 @@ export function SiteHeader() {
             to="/"
             className="text-xl font-semibold tracking-tight text-[var(--ink-primary)] whitespace-nowrap shrink-0"
           >
-            NotchBook
+            DeskFox
           </Link>
 
           {/* Zone 2: Minimal single-line editorial navigation */}

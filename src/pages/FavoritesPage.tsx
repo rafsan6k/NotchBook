@@ -8,7 +8,7 @@ import { ToolCard } from '../components/shared/ToolCard';
 
 export function FavoritesPage() {
   useDocumentMeta(
-    'Favorites & Recently Used — NotchBook',
+    'Favorites & Recently Used — DeskFox',
     'Return to your saved favorite student tools and revisit recently opened utilities stored locally on your device.'
   );
 

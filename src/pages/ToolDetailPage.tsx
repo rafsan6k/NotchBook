@@ -17,10 +17,10 @@ export function ToolDetailPage() {
   const { isFavorite, toggleFavorite, recordToolVisit } = useAppState();
 
   useDocumentMeta(
-    tool ? `${tool.name} — NotchBook` : 'Tool Not Found — NotchBook',
+    tool ? `${tool.name} — DeskFox` : 'Tool Not Found — DeskFox',
     tool
       ? tool.longDescription
-      : 'The requested student tool route could not be found. Browse all 18 tools on NotchBook.'
+      : 'The requested student tool route could not be found. Browse all 18 tools on DeskFox.'
   );
 
   useEffect(() => {

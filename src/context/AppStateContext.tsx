@@ -150,7 +150,7 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
   const clearLocalToolState = useCallback(() => {
     setFavorites([]);
     setRecents([]);
-    setLiveAnnouncement('Cleared saved NotchBook local data.');
+    setLiveAnnouncement('Cleared saved DeskFox local data.');
   }, []);
 
   return (
