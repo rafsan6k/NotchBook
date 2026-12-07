@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/tools</loc></url>
+  <url><loc>/favorites</loc></url>
+  <url><loc>/about</loc></url>
+  <url><loc>/contact</loc></url>
+  <url><loc>/privacy</loc></url>
+  <url><loc>/category/study-productivity</loc></url>
+  <url><loc>/category/math-science</loc></url>
+  <url><loc>/category/pdf-documents</loc></url>
+  <url><loc>/category/writing-language</loc></url>
+  <url><loc>/category/learning-revision</loc></url>
+  <url><loc>/category/student-life</loc></url>
+  <url><loc>/tools/pomodoro-timer</loc></url>
+  <url><loc>/tools/study-planner</loc></url>
+  <url><loc>/tools/exam-countdown</loc></url>
+  <url><loc>/tools/scientific-calculator</loc></url>
+  <url><loc>/tools/gpa-calculator</loc></url>
+  <url><loc>/tools/percentage-calculator</loc></url>
+  <url><loc>/tools/unit-converter</loc></url>
+  <url><loc>/tools/pdf-merger</loc></url>
+  <url><loc>/tools/pdf-splitter</loc></url>
+  <url><loc>/tools/pdf-compressor</loc></url>
+  <url><loc>/tools/image-to-pdf</loc></url>
+  <url><loc>/tools/word-counter</loc></url>
+  <url><loc>/tools/character-counter</loc></url>
+  <url><loc>/tools/text-formatter</loc></url>
+  <url><loc>/tools/flashcard-maker</loc></url>
+  <url><loc>/tools/quiz-maker</loc></url>
+  <url><loc>/tools/budget-planner</loc></url>
+  <url><loc>/tools/attendance-tracker</loc></url>
+</urlset>

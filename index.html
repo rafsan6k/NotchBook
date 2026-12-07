@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NotchBook — Student Tools Platform</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="18 free, private student tools for GPA calculations, study timers, PDF tasks, flashcards, and notes. No account required."
+    />
+    <meta property="og:site_name" content="NotchBook" />
+    <meta property="og:title" content="NotchBook — Student Tools Platform" />
+    <meta
+      property="og:description"
+      content="18 free, private student tools for GPA calculations, study timers, PDF tasks, flashcards, and notes. No account required."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NotchBook — Student Tools Platform" />
+    <meta
+      name="twitter:description"
+      content="18 free, private student tools for GPA calculations, study timers, PDF tasks, flashcards, and notes. No account required."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "NotchBook",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "18 free, private student tools for GPA calculations, study timers, PDF tasks, flashcards, and notes. No account required.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('scholardesk_theme');
+          if (pref !== 'light' && pref !== 'dark' && pref !== 'system') {
+            pref = 'system';
+          }
+          var resolved =
+            pref === 'system'
+              ? window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+              : pref;
+          var root = document.documentElement;
+          if (resolved === 'dark') {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          }
+        } catch (e) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.style.colorScheme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FEFCE1] text-[#070604] dark:bg-[#070604] dark:text-[#FEFCE1] antialiased selection:bg-[#E1CFA6] selection:text-[#070604] dark:selection:bg-[#E5B165]/30 dark:selection:text-[#FEFCE1]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
