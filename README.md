@@ -89,7 +89,7 @@ Wafflekit is engineered around a strict **backend-free, local-first** design:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/wafflekit.git
+   git clone https://github.com/rafsan6k/wafflekit.git
    cd wafflekit
    ```
 
