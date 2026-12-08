@@ -2,98 +2,94 @@
 
 > **Your tools. Your device. Your data.**
 
-Wafflekit is a free, open-source collection of practical utilities built for students worldwide. It brings everyday academic, calculation, document, and study tools together into a single, distraction-free web workspace without requiring accounts or cloud subscriptions.
+Wafflekit is a free, open-source collection of 18 practical student utilities brought together in a single, distraction-free web workspace. Built around a privacy-first, backend-free, local-first architecture, every tool runs directly in your browser without user accounts, cloud storage, or unnecessary tracking.
 
 ---
 
-## Introduction
+## Why Wafflekit
 
-Students routinely jump between disconnected websites for focus timers, GPA checks, PDF merging, text counting, flashcards, and attendance tracking. Wafflekit consolidates 18 focused utilities into one fast, lightweight interface that runs directly in your browser.
+Students routinely switch between disconnected, ad-heavy websites for focus timers, GPA checks, PDF merging, word counts, flashcards, and attendance logs. Wafflekit brings those everyday academic and student-life tools together into one fast, consistent workspace inspired by calm print typography—with full Light, Dark, and System theme support.
 
-- **No sign-up walls:** Start using any tool instantly without creating an account or providing an email address.
-- **Local-first execution:** Calculations, study planners, flashcards, and PDF operations run locally on your machine.
-- **Calm editorial design:** A clean, warm interface inspired by print typography and editorial layouts, with light, dark, and system theme modes.
+- **Zero accounts or sign-up walls:** Open any tool and start immediately with no registration or email required.
+- **Local-first storage:** Preferences stay in `localStorage`, and structured records stay in browser `IndexedDB` on your device.
+- **In-browser file handling:** PDF merging, splitting, optimization, and image-to-PDF conversion happen directly in browser memory via `pdf-lib`.
+- **Transparent math & limits:** Grading scales, reading-speed assumptions, character-counting rules, and PDF optimization limits are shown clearly beside each tool.
 
 ---
 
-## Features
+## Features — All 18 Tools
 
-Wafflekit includes 18 fully implemented tools across six categories:
+Wafflekit organizes 18 complete tools across six categories:
 
 ### 1. Productivity
-* **01. Pomodoro Timer:** Time your study blocks and breaks with customizable session lengths and wall-clock accuracy.
-* **02. Study Planner:** Organize homework, reading assignments, and project deadlines in a simple checklist.
-* **03. Exam Countdown:** Track days and hours remaining until midterm and final exams.
+* **01. Pomodoro Timer** — Configurable focus, short break, and long break sessions using accurate wall-clock timing and optional audio chimes.
+* **02. Study Planner** — Personal study checklist with subjects, due dates, estimated durations, and status filters (`All`, `Upcoming`, `Overdue`, `Completed`).
+* **03. Exam Countdown** — Track days and hours remaining until upcoming exams with chronological sorting and clear past-date handling.
 
 ### 2. Calculators
-* **04. Scientific Calculator:** Evaluate arithmetic, powers, trigonometric functions, and logarithms safely in your browser.
-* **05. GPA Calculator:** Calculate semester or cumulative GPA across configurable 4.0, 4.3, or percentage scales.
-* **06. Percentage Calculator:** Solve discounts, test scores, markups, and percent changes with step-by-step formulas.
-* **07. Unit Converter:** Convert length, weight, temperature, volume, time, and speed instantly.
+* **04. Scientific Calculator** — Deterministic expression parser supporting arithmetic, powers, roots, factorials, constants (`pi`, `e`), logarithms, and `DEG`/`RAD` trigonometry without `eval`.
+* **05. GPA Calculator** — Compute weighted GPA across US 4.0 Standard, 4.3 Plus/Minus, or Percentage-to-4.0 scales with full quality-point breakdowns.
+* **06. Percentage Calculator** — Solve `X% of Y`, part-to-whole ratios, percentage increase/decrease, and percentage change with step-by-step formulas.
+* **07. Unit Converter** — Convert length, mass, temperature (`°C`, `°F`, `K`), volume, time, and speed with verified conversion factors.
 
 ### 3. PDF & Documents
-* **08. PDF Merger:** Combine multiple PDF files into one clean document directly in browser memory.
-* **09. PDF Splitter:** Extract specific pages or page ranges from a PDF into a new downloadable document.
-* **10. PDF Compressor:** Optimize PDF internal structure and streams with exact before-and-after size metrics.
-* **11. Image to PDF:** Turn photos of lecture notes, whiteboard sketches, or scans into a clean multi-page PDF.
+* **08. PDF Merger** — Combine multiple PDF files in your chosen order directly inside browser memory.
+* **09. PDF Splitter** — Inspect page counts and extract specific pages or ranges (e.g., `1-3, 5, 8-10`) into a new PDF.
+* **10. PDF Compressor** — Apply lossless object-stream optimization and optional metadata cleanup locally, with exact before-and-after byte metrics.
+* **11. Image to PDF** — Assemble ordered JPEG and PNG images into a clean multi-page PDF with A4, Letter, or image-fit sizing and orientation controls.
 
 ### 4. Text & Writing
-* **12. Word Counter:** Count words, characters, sentences, and estimated reading time as you type.
-* **13. Character Counter:** Track strict character counts with or without spaces, lines, and social media limits.
-* **14. Text Formatter:** Fix capitalization, remove extra spaces, and clean up messy line breaks.
+* **12. Word Counter** — Live counts for words, characters (with/without spaces), sentences, paragraphs, and customizable WPM reading time.
+* **13. Character Counter** — Track strict character limits with both visual Unicode grapheme cluster counts and UTF-16 code-unit counts.
+* **14. Text Formatter** — Clean up text case (`UPPERCASE`, `lowercase`, `Title Case`), extra whitespace, duplicate blank lines, and line breaks cleanly.
 
 ### 5. Study & Learning
-* **15. Flashcard Maker:** Build study decks, flip question-answer cards, and track self-ratings (Known / Needs Review).
-* **16. Quiz Maker:** Author multiple-choice practice quizzes and test yourself with transparent scoring.
+* **15. Flashcard Maker** — Build multiple decks, flip question-answer cards, reorder items, track `Known` / `Needs Review` ratings, and export/import JSON decks.
+* **16. Quiz Maker** — Author multiple-choice practice quizzes with validated answer keys, attempt scoring, and full answer review.
 
 ### 6. Student Management
-* **17. Budget Planner:** Track student expenses, allowances, and remaining savings in a simple ledger.
-* **18. Attendance Tracker:** Keep track of class attendance, absences, and excused days per course.
+* **17. Budget Planner** — Log student income and expenses with currency display labels, category/month filters, and net balance tracking.
+* **18. Attendance Tracker** — Track attended, absent, and excused classes per course with configurable excused-session denominator rules.
 
 ---
 
 ## Privacy & Architecture
 
-Wafflekit is designed around a strict local-first, backend-free architecture:
+Wafflekit is engineered around a strict **backend-free, local-first** design:
 
-- **No Remote Database:** There is no server-side user database or cloud storage account backing your data.
-- **Browser Storage:** 
-  - `localStorage` is used for lightweight preferences (theme settings, favorites, recent tools history, and timer settings).
-  - `IndexedDB` is used for structured records (study planner tasks, exam countdowns, GPA logs, flashcard decks, quizzes, budget entries, and attendance records).
-- **In-Memory File Processing:** PDF and image operations (`pdf-lib`) execute entirely within browser memory. Files are never uploaded to any remote server.
-- **Network Requests:** Loading Wafflekit fetches static web assets, icons, and Google Fonts needed to render the interface, without advertising scripts or behavioral tracking pixels.
-- **Limitations:** Clearing your browser site data or cookies will erase your saved local records. Exporting important flashcard decks or notes when needed is recommended.
-
----
-
-## Screenshots
-
-*(Screenshots of the Wafflekit homepage, tool directory, and calculator workspaces can be added here once published.)*
+- **No Remote Backend or Database:** There is no user authentication service, remote database, or cloud file storage.
+- **Browser Persistence:**
+  - `localStorage` stores lightweight UI preferences (theme mode, favorites, recent tool history, and Pomodoro timer settings).
+  - `IndexedDB` stores structured user data (study tasks, exam countdowns, GPA courses, flashcard decks, quizzes, budget entries, and attendance records).
+- **Client-Side Document Processing:** PDF and image uploads are validated by binary file headers and processed purely in browser RAM (`pdf-lib`). Files are never uploaded to any external server.
+- **Network Behavior:** Loading Wafflekit fetches only the static application bundle, SVG icons, and Google Fonts (`Source Sans 3` and `JetBrains Mono`). No advertising scripts, behavioral tracking pixels, or analytics SDKs are included.
+- **Data Reset & Portability:** Users can wipe all saved Wafflekit data anytime from the **Privacy & Local Storage** page (`/privacy`). Clearing browser site data also removes local records; export flashcard decks via JSON if you want backups.
 
 ---
 
 ## Tech Stack
 
-Wafflekit is built using modern web standards:
 - **React 19** & **TypeScript**
-- **Vite** (Fast build tool and dev server)
-- **Tailwind CSS v4** (Styling and design tokens)
-- **React Router DOM v7** (Client-side routing)
-- **pdf-lib** (Client-side PDF manipulation)
-- **Lucide React** (Icons)
+- **Vite** (Development server & production bundler)
+- **Tailwind CSS v4** (Design tokens, light/dark themes, responsive layout)
+- **React Router DOM v7** (Client-side routing with lazy-loaded pages)
+- **pdf-lib** (Client-side PDF creation, merging, splitting, and optimization)
+- **Lucide React** (UI iconography)
 
 ---
 
 ## Getting Started
 
 ### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) (v18 or higher recommended) installed on your system.
 
-### Installation
+- [Node.js](https://nodejs.org/) v18 or higher
+- `npm` (or `bun`)
+
+### Installation & Local Development
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/wafflekit.git
+   git clone https://github.com/<your-username>/wafflekit.git
    cd wafflekit
    ```
 
@@ -108,10 +104,15 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher recommended) in
    ```
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-4. Build for production:
-   ```bash
-   npm run build
-   ```
+### Available Scripts
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start the Vite development server on port `3000` |
+| `npm run build` | Build the optimized static production bundle into `dist/` |
+| `npm run preview` | Preview the production `dist/` build locally |
+| `npm run lint` | Run TypeScript type-checking (`tsc --noEmit`) |
+| `npx tsx --test src/lib/tools/allTools.test.ts` | Run the automated unit test suite across all 18 tools |
 
 ---
 
@@ -119,58 +120,54 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher recommended) in
 
 ```text
 wafflekit/
-├── public/             # Static assets, robots.txt, sitemap.xml, and favicon
+├── public/                 # Favicon (favicon.svg), robots.txt, and sitemap.xml
 ├── src/
-│   ├── components/     # Shared layout, navigation, and UI components
-│   ├── context/        # AppStateContext (theme, favorites, recents)
-│   ├── data/           # Tool registry (all 18 tools) and categories
-│   ├── features/       # Tool-specific calculation and workspace modules
-│   ├── hooks/          # Document meta and utility hooks
-│   ├── lib/            # Storage, IndexedDB helpers, and PDF utilities
-│   ├── pages/          # Route page components (Home, Tools, About, Privacy, etc.)
-│   ├── types/          # TypeScript interface definitions
-│   ├── App.tsx         # Root component and router configuration
-│   └── main.tsx        # Application entry point
-├── index.html          # HTML entry point with OpenGraph & Schema.org tags
-├── package.json        # Dependencies and build scripts
-└── vite.config.ts      # Vite bundler configuration
+│   ├── components/         # Shared layout (header, footer) and UI components
+│   ├── context/            # AppStateContext (theme, favorites, recents, announcements)
+│   ├── data/               # Tool registry (18 tools) and 6 category definitions
+│   ├── features/           # Feature workspaces organized by tool category
+│   ├── hooks/              # Document title, meta tags, and canonical URL hooks
+│   ├── lib/                # Local storage, IndexedDB wrappers, calculator/PDF helpers, tests
+│   ├── pages/              # Route views (Home, Directory, Category, Tool, Favorites, About, Contact, Privacy, 404)
+│   ├── types/              # Shared TypeScript interfaces
+│   ├── App.tsx             # Root application shell and client-side routes
+│   └── main.tsx            # Entry point
+├── index.html              # HTML shell with Open Graph, Twitter Card, and Schema.org metadata
+├── metadata.json           # Application metadata
+├── package.json            # Dependencies and scripts
+└── vite.config.ts          # Vite configuration
 ```
 
 ---
 
 ## Deployment
 
-Wafflekit is a fully static Single Page Application (SPA) and can be deployed on any static hosting platform such as Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+Wafflekit compiles to a fully static Single Page Application (`dist/`) and can be hosted on **Vercel**, **Netlify**, **Cloudflare Pages**, or **GitHub Pages**.
 
-To deploy on Vercel:
-1. Push your repository to GitHub.
-2. Import the project into Vercel.
-3. Use the default build settings:
+### Deploying on Vercel
+
+1. Push the repository to GitHub.
+2. Import the repository in the Vercel dashboard.
+3. Keep the Vite build defaults:
+   - **Framework Preset:** `Vite`
    - **Build Command:** `npm run build`
    - **Output Directory:** `dist`
-4. Deploy.
+4. Configure an SPA fallback rewrite to `/index.html` (if not handled automatically by your host) so direct links to routes like `/tools/gpa-calculator` or `/privacy` resolve properly.
 
 ---
 
 ## Contributing
 
-Contributions, bug reports, and suggestions for new student tools are welcome.
+Contributions, bug reports, and ideas for student utilities are welcome:
 
 1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/new-tool`).
-3. Commit your changes (`git commit -m 'Add new utility'`).
-4. Push to the branch (`git push origin feature/new-tool`).
-5. Open a Pull Request.
+2. Create a feature branch (`git checkout -b feature/your-feature`).
+3. Make your changes and run `npm run lint`, `npm run build`, and `npx tsx --test src/lib/tools/allTools.test.ts`.
+4. Commit your changes (`git commit -m "Add your feature"`).
+5. Push to your branch (`git push origin feature/your-feature`) and open a Pull Request.
 
 ---
 
 ## License
 
-This project currently has no specified open-source license. All rights reserved by the repository authors.
-
----
-
-## Contact & Links
-
-- **Repository:** [GitHub Repository Placeholder](https://github.com/your-username/wafflekit)
-- **Live Preview:** [Development App URL](https://ais-dev-ipwb3o5slwzh632tb7lwhe-667567495706.asia-east1.run.app)
+All rights reserved by the project author unless an open-source license file (`LICENSE`) is added to the repository.

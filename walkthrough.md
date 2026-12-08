@@ -1,4 +1,4 @@
-# Security Summary
+# Wafflekit — Security Summary
 
 **Reviewed Files**: 48
 **Issues Resolved**: 4
