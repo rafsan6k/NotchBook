@@ -150,7 +150,7 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
   const clearLocalToolState = useCallback(() => {
     setFavorites([]);
     setRecents([]);
-    setLiveAnnouncement('Cleared saved DeskFox local data.');
+    setLiveAnnouncement('Cleared saved Wafflekit local data.');
   }, []);
 
   return (

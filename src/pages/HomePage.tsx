@@ -96,7 +96,7 @@ function EditorialComposition() {
 
 export function HomePage() {
   useDocumentMeta(
-    'DeskFox — Student Tools Platform',
+    'Wafflekit — Student Tools Platform',
     'Your tools. Your device. Your data. 18 free student tools for GPA calculations, study timers, PDF handling, flashcards, and notes. No account required.'
   );
 

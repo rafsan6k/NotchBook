@@ -1,24 +1,24 @@
-# DeskFox
+# Wafflekit
 
 > **Your tools. Your device. Your data.**
 
-DeskFox is a free, open-source collection of practical utilities built for students worldwide. It brings everyday academic, calculation, document, and study tools together into a single, distraction-free web workspace without requiring accounts or cloud subscriptions.
+Wafflekit is a free, open-source collection of practical utilities built for students worldwide. It brings everyday academic, calculation, document, and study tools together into a single, distraction-free web workspace without requiring accounts or cloud subscriptions.
 
 ---
 
 ## Introduction
 
-Students routinely jump between disconnected websites for focus timers, GPA checks, PDF merging, text counting, flashcards, and attendance tracking. DeskFox consolidates 18 focused utilities into one fast, lightweight interface that runs directly in your browser.
+Students routinely jump between disconnected websites for focus timers, GPA checks, PDF merging, text counting, flashcards, and attendance tracking. Wafflekit consolidates 18 focused utilities into one fast, lightweight interface that runs directly in your browser.
 
 - **No sign-up walls:** Start using any tool instantly without creating an account or providing an email address.
 - **Local-first execution:** Calculations, study planners, flashcards, and PDF operations run locally on your machine.
-- **Calm editorial design:** A clean, warm interface inspired by print typography and editorial layouts.
+- **Calm editorial design:** A clean, warm interface inspired by print typography and editorial layouts, with light, dark, and system theme modes.
 
 ---
 
 ## Features
 
-DeskFox includes 18 fully implemented tools across six categories:
+Wafflekit includes 18 fully implemented tools across six categories:
 
 ### 1. Productivity
 * **01. Pomodoro Timer:** Time your study blocks and breaks with customizable session lengths and wall-clock accuracy.
@@ -54,26 +54,27 @@ DeskFox includes 18 fully implemented tools across six categories:
 
 ## Privacy & Architecture
 
-DeskFox is designed around a strict local-first, backend-free architecture:
+Wafflekit is designed around a strict local-first, backend-free architecture:
 
 - **No Remote Database:** There is no server-side user database or cloud storage account backing your data.
 - **Browser Storage:** 
-  - `localStorage` is used for lightweight preferences (theme settings, favorites, recent tools history).
+  - `localStorage` is used for lightweight preferences (theme settings, favorites, recent tools history, and timer settings).
   - `IndexedDB` is used for structured records (study planner tasks, exam countdowns, GPA logs, flashcard decks, quizzes, budget entries, and attendance records).
 - **In-Memory File Processing:** PDF and image operations (`pdf-lib`) execute entirely within browser memory. Files are never uploaded to any remote server.
-- **Limitations:** Clearing your browser site data or cookies will erase your saved local records. We recommend exporting important flashcard decks or notes if needed.
+- **Network Requests:** Loading Wafflekit fetches static web assets, icons, and Google Fonts needed to render the interface, without advertising scripts or behavioral tracking pixels.
+- **Limitations:** Clearing your browser site data or cookies will erase your saved local records. Exporting important flashcard decks or notes when needed is recommended.
 
 ---
 
 ## Screenshots
 
-*(Screenshots of the DeskFox homepage, tool directory, and calculator workspaces can be added here once published.)*
+*(Screenshots of the Wafflekit homepage, tool directory, and calculator workspaces can be added here once published.)*
 
 ---
 
 ## Tech Stack
 
-DeskFox is built using modern web standards:
+Wafflekit is built using modern web standards:
 - **React 19** & **TypeScript**
 - **Vite** (Fast build tool and dev server)
 - **Tailwind CSS v4** (Styling and design tokens)
@@ -92,8 +93,8 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher recommended) in
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/deskfox.git
-   cd deskfox
+   git clone https://github.com/your-username/wafflekit.git
+   cd wafflekit
    ```
 
 2. Install dependencies:
@@ -117,8 +118,8 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher recommended) in
 ## Project Structure
 
 ```text
-deskfox/
-├── public/             # Static assets and favicons
+wafflekit/
+├── public/             # Static assets, robots.txt, sitemap.xml, and favicon
 ├── src/
 │   ├── components/     # Shared layout, navigation, and UI components
 │   ├── context/        # AppStateContext (theme, favorites, recents)
@@ -139,7 +140,7 @@ deskfox/
 
 ## Deployment
 
-DeskFox is a fully static Single Page Application (SPA) and can be deployed on any static hosting platform such as Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+Wafflekit is a fully static Single Page Application (SPA) and can be deployed on any static hosting platform such as Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
 
 To deploy on Vercel:
 1. Push your repository to GitHub.
@@ -158,7 +159,7 @@ Contributions, bug reports, and suggestions for new student tools are welcome.
 1. Fork the repository.
 2. Create a feature branch (`git checkout -b feature/new-tool`).
 3. Commit your changes (`git commit -m 'Add new utility'`).
-4. Push to the branch (`git origin push feature/new-tool`).
+4. Push to the branch (`git push origin feature/new-tool`).
 5. Open a Pull Request.
 
 ---
@@ -171,5 +172,5 @@ This project currently has no specified open-source license. All rights reserved
 
 ## Contact & Links
 
-- **Repository:** [GitHub Repository Placeholder](https://github.com/your-username/deskfox)
+- **Repository:** [GitHub Repository Placeholder](https://github.com/your-username/wafflekit)
 - **Live Preview:** [Development App URL](https://ais-dev-ipwb3o5slwzh632tb7lwhe-667567495706.asia-east1.run.app)

@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-2.5">
             <Link to="/" className="text-lg font-semibold tracking-tight text-[var(--ink-primary)]">
-              DeskFox
+              Wafflekit
             </Link>
             <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent-primary)] font-mono">
               Your tools. Your device. Your data.
@@ -80,7 +80,7 @@ export function SiteFooter() {
 
         <div className="mt-10 pt-6 border-t border-[var(--border-hairline)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[var(--ink-muted)]">
           <div className="space-y-0.5">
-            <p className="font-medium text-[var(--ink-primary)]">DeskFox · Your tools. Your device. Your data.</p>
+            <p className="font-medium text-[var(--ink-primary)]">Wafflekit · Your tools. Your device. Your data.</p>
             <p>Simple, useful tools for students. Designed with your privacy in mind.</p>
           </div>
           <p className="sm:text-right max-w-sm">Calculations and PDF processing run locally in your browser; saved items remain on this device.</p>

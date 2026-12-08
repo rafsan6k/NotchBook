@@ -23,7 +23,7 @@ function parseSort(raw: string | null): 'number' | 'az' | 'za' | 'featured' {
 
 export function ToolsDirectoryPage() {
   useDocumentMeta(
-    'All 18 Student Tools — DeskFox',
+    'All 18 Student Tools — Wafflekit',
     'Browse, search, and filter all 18 local-first student tools across Productivity, Calculators, PDF & Documents, Text & Writing, Study & Learning, and Student Management.'
   );
 

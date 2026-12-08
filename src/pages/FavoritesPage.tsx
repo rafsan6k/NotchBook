@@ -8,7 +8,7 @@ import { ToolCard } from '../components/shared/ToolCard';
 
 export function FavoritesPage() {
   useDocumentMeta(
-    'Favorites & Recently Used — DeskFox',
+    'Favorites & Recently Used — Wafflekit',
     'Return to your saved favorite student tools and revisit recently opened utilities stored locally on your device.'
   );
 

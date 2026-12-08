@@ -4,8 +4,8 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 
 export function AboutPage() {
   useDocumentMeta(
-    'About — DeskFox Student Tools Platform',
-    'Why DeskFox exists: 18 free, private student tools that run locally in your browser.'
+    'About — Wafflekit Student Tools Platform',
+    'Why Wafflekit exists: 18 free, private student tools that run locally in your browser.'
   );
 
   return (
@@ -18,7 +18,7 @@ export function AboutPage() {
           Simple, honest tools for everyday student work.
         </h1>
         <p className="text-base text-[var(--ink-secondary)] leading-relaxed">
-          Most students have ten tabs open just to get through homework: one site for a study timer, another for GPA calculations that asks for an email, and an ad-heavy converter to merge two PDFs. DeskFox puts 18 practical tools into one quiet, distraction-free place. You don’t need an account, and your files never leave your device.
+          Most students have ten tabs open just to get through homework: one site for a study timer, another for GPA calculations that asks for an email, and an ad-heavy converter to merge two PDFs. Wafflekit puts 18 practical tools into one quiet, distraction-free place. You don’t need an account, and your files never leave your device.
         </p>
       </header>
 
@@ -41,9 +41,9 @@ export function AboutPage() {
       </section>
 
       <section className="space-y-3 border-t border-[var(--border-hairline)] pt-8">
-        <h2 className="text-lg font-semibold text-[var(--ink-primary)]">What DeskFox is (and isn’t)</h2>
+        <h2 className="text-lg font-semibold text-[var(--ink-primary)]">What Wafflekit is (and isn’t)</h2>
         <p className="text-sm text-[var(--ink-secondary)] leading-relaxed">
-          DeskFox is a handy set of 18 everyday utilities: calculating a grade, setting a focus timer, combining lecture slides, or testing your recall with flashcards. It is designed to be a quick, reliable helper for your studies—not a replacement for your university’s official transcript portal or course software.
+          Wafflekit is a handy set of 18 everyday utilities: calculating a grade, setting a focus timer, combining lecture slides, or testing your recall with flashcards. It is designed to be a quick, reliable helper for your studies—not a replacement for your university’s official transcript portal or course software.
         </p>
         <div className="pt-3">
           <Link

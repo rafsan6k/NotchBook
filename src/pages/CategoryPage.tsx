@@ -11,10 +11,10 @@ export function CategoryPage() {
   const category = slug ? getCategoryBySlug(slug) : undefined;
 
   useDocumentMeta(
-    category ? `${category.name} Tools — DeskFox` : 'Category Not Found — DeskFox',
+    category ? `${category.name} Tools — Wafflekit` : 'Category Not Found — Wafflekit',
     category
       ? category.description
-      : 'Browse all six academic and student-life tool categories on DeskFox.'
+      : 'Browse all six academic and student-life tool categories on Wafflekit.'
   );
 
   if (!category) {

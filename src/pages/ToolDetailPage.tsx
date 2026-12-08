@@ -17,10 +17,10 @@ export function ToolDetailPage() {
   const { isFavorite, toggleFavorite, recordToolVisit } = useAppState();
 
   useDocumentMeta(
-    tool ? `${tool.name} — DeskFox` : 'Tool Not Found — DeskFox',
+    tool ? `${tool.name} — Wafflekit` : 'Tool Not Found — Wafflekit',
     tool
       ? tool.longDescription
-      : 'The requested student tool route could not be found. Browse all 18 tools on DeskFox.'
+      : 'The requested student tool route could not be found. Browse all 18 tools on Wafflekit.'
   );
 
   useEffect(() => {
